@@ -1,0 +1,12 @@
+[package]
+name = "cdli-atf-parser"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Zero-dependency parser for CDLI ATF Sumerian corpora"
+repository = "https://github.com/RandyMcMillan/cdli-atf-parser"
+keywords = ["cdli", "atf", "sumerian", "cuneiform", "corpus"]
+categories = ["parser-implementations", "text-processing"]
+publish = false
+
+[dependencies]
